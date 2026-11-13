@@ -167,6 +167,29 @@ img,video{max-width:100%;display:block;}
 .reel-caption{position:absolute;left:20px;bottom:16px;font-family:'Anton',sans-serif;font-size:clamp(18px,2.6vw,32px);text-transform:uppercase;line-height:0.92;pointer-events:none;text-shadow:0 8px 30px rgba(0,0,0,0.7);}
 .reel-sub{margin-top:18px;max-width:920px;margin-left:auto;margin-right:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-family:'DM Mono',monospace;color:var(--text-dim);font-size:12px;text-transform:uppercase;letter-spacing:0.03em;}
 
+/* ===== Consulting videos (added) ===== */
+.vid-sub{margin-top:110px;}
+.vid-sub .sub-title{font-size:clamp(26px,3.6vw,46px);line-height:0.95;margin-bottom:12px;}
+.vid-sub .sub-lead{max-width:720px;font-size:16px;line-height:1.7;color:var(--text-dim);margin-bottom:40px;}
+.vid-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--line);border:1px solid var(--line);}
+.vid-card{background:var(--bg-card);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s;}
+.vid-card.in{opacity:1;transform:translateY(0);}
+.vid-media{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;}
+.vid-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;}
+.vid-index{position:absolute;top:12px;left:14px;z-index:2;pointer-events:none;font-family:'DM Mono',monospace;font-size:11px;color:var(--orange);letter-spacing:0.04em;text-shadow:0 2px 10px rgba(0,0,0,0.8);}
+.vid-body{padding:22px 24px 26px;}
+.vid-title{font-family:'Anton',sans-serif;font-size:21px;text-transform:uppercase;line-height:1.02;margin-bottom:8px;transition:color .3s,transform .3s;}
+.vid-card:hover .vid-title{color:var(--green);transform:translateX(4px);}
+.vid-cap{font-size:14px;color:var(--text-dim);line-height:1.6;}
+@media(max-width:640px){.vid-grid{grid-template-columns:1fr;}.vid-sub{margin-bottom:60px !important;}}
+.vid-yt{display:inline-block;margin-top:4px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.05em;text-transform:uppercase;color:var(--text-dim2);border-bottom:1px solid var(--line);transition:color .25s,border-color .25s;}
+.vid-yt:hover{color:var(--orange);border-color:var(--orange);}
+.vid-thumb{position:absolute;inset:0;display:block;}
+.vid-thumb img{width:100%;height:100%;object-fit:cover;}
+.vid-thumb::after{content:'';position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(5,5,6,0.7) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f4f1e9' d='M9 6v12l10-6z'/%3E%3C/svg%3E") center/28px no-repeat;border:1px solid rgba(244,241,233,0.4);}
+.vid-thumb:hover::after{background-color:var(--orange);}
+/* ===== end consulting videos ===== */
+
 /* metrics */
 .metrics{border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
 .metrics .wrap{padding:0;max-width:1360px;}
@@ -557,6 +580,58 @@ footer{margin-top:80px;padding:24px 0;border-top:1px solid var(--line);display:f
         </div>
         <div class="work-count">Twenty Years / Twenty-Seven Stories</div>
       </div>
+
+      <!-- Consulting videos section start -->
+      <div class="vid-sub" style="margin-top:0;margin-bottom:90px;">
+        <div class="reveal">
+          <div class="section-number">05.1 / Campaign</div>
+          <h3 class="display sub-title">Google India</h3>
+          <p class="sub-lead">Fresh campaign for Google Search. A short 20-second creative made completely using AI, emphasising that Google Search can now understand every regional slang and nuance, and for free. Created in multiple languages at the same time.</p>
+        </div>
+        <div class="vid-grid" id="vidGrid">
+        <article class="vid-card">
+          <div class="vid-media">
+            <span class="vid-index">01</span>
+            <iframe id="yt1" src="https://www.youtube-nocookie.com/embed/5997RCvtvvg?rel=0&amp;modestbranding=1&amp;playsinline=1&amp;enablejsapi=1" title="Google India film 01" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          </div>
+          <div class="vid-body">
+            <h4 class="vid-title">Google Search / Film 01</h4>
+            <a class="vid-yt" href="https://youtu.be/5997RCvtvvg" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+          </div>
+        </article>
+        <article class="vid-card">
+          <div class="vid-media">
+            <span class="vid-index">02</span>
+            <iframe id="yt2" src="https://www.youtube-nocookie.com/embed/Y0-SXB5YQrI?rel=0&amp;modestbranding=1&amp;playsinline=1&amp;enablejsapi=1" title="Google India film 02" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          </div>
+          <div class="vid-body">
+            <h4 class="vid-title">Google Search / Film 02</h4>
+            <a class="vid-yt" href="https://youtu.be/Y0-SXB5YQrI" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+          </div>
+        </article>
+        <article class="vid-card">
+          <div class="vid-media">
+            <span class="vid-index">03</span>
+            <iframe id="yt3" src="https://www.youtube-nocookie.com/embed/DKG4eEWyw7U?rel=0&amp;modestbranding=1&amp;playsinline=1&amp;enablejsapi=1" title="Google India film 03" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          </div>
+          <div class="vid-body">
+            <h4 class="vid-title">Google Search / Film 03</h4>
+            <a class="vid-yt" href="https://youtu.be/DKG4eEWyw7U" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+          </div>
+        </article>
+        <article class="vid-card">
+          <div class="vid-media">
+            <span class="vid-index">04</span>
+            <iframe id="yt4" src="https://www.youtube-nocookie.com/embed/HNA5ow1tQ0Q?rel=0&amp;modestbranding=1&amp;playsinline=1&amp;enablejsapi=1" title="Google India film 04" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          </div>
+          <div class="vid-body">
+            <h4 class="vid-title">Google Search / Film 04</h4>
+            <a class="vid-yt" href="https://youtu.be/HNA5ow1tQ0Q" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+          </div>
+        </article>
+        </div>
+      </div>
+      <!-- Consulting videos section end -->
       <div class="filters reveal">
         <button class="filter-btn active" data-filter="all">All Work <span class="count-badge" id="cnt-all"></span></button>
         <button class="filter-btn" data-filter="ads">Advertising Campaigns <span class="count-badge" id="cnt-ads"></span></button>
@@ -1064,6 +1139,46 @@ if(reelSection){
   reelIO.observe(reelSection);
 }
 
+
+// ---------- Google India YouTube videos (added): entrance, hover ring, one-at-a-time playback ----------
+(function(){
+  const cards=document.querySelectorAll("#vidGrid .vid-card");
+  const cardIO=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); cardIO.unobserve(e.target); } });
+  },{threshold:0.15});
+  cards.forEach((c,i)=>{ c.style.transitionDelay=(i%2)*90+"ms"; cardIO.observe(c);
+    c.addEventListener("mouseenter",()=>{ const r=document.getElementById("cring"); if(r) r.classList.add("hover"); });
+    c.addEventListener("mouseleave",()=>{ const r=document.getElementById("cring"); if(r) r.classList.remove("hover"); });
+  });
+  if(location.protocol==="file:"){
+    // YouTube blocks embeds on pages opened from disk: show thumbnail that opens YouTube instead
+    document.querySelectorAll("#vidGrid .vid-card").forEach(c=>{
+      const f=c.querySelector("iframe"), l=c.querySelector(".vid-yt"); if(!f||!l) return;
+      const id=l.href.split("youtu.be/")[1];
+      const a=document.createElement("a"); a.className="vid-thumb"; a.href=l.href; a.target="_blank"; a.rel="noopener";
+      a.innerHTML='<img alt="" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg">';
+      f.replaceWith(a);
+    });
+    return;
+  }
+  const players=[];
+  const reel=document.getElementById("showreelVideo");
+  function pauseAll(except){ players.forEach(p=>{ if(p!==except && p.pauseVideo) try{ p.pauseVideo(); }catch(e){} }); }
+  if(reel) reel.addEventListener("play",()=>pauseAll(null));
+  window.onYouTubeIframeAPIReady=function(){
+    document.querySelectorAll("#vidGrid iframe").forEach(f=>{
+      const p=new YT.Player(f,{events:{onStateChange:(ev)=>{
+        if(ev.data===1){ pauseAll(p); if(reel && !reel.paused) reel.pause(); }
+      }}});
+      players.push(p);
+    });
+  };
+  const tag=document.createElement("script"); tag.src="https://www.youtube.com/iframe_api"; document.head.appendChild(tag);
+  const vio=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(!e.isIntersecting){ const p=players.find(x=>x.getIframe && x.getIframe()===e.target); if(p && p.pauseVideo) try{ p.pauseVideo(); }catch(err){} } });
+  },{threshold:0.1});
+  document.querySelectorAll("#vidGrid iframe").forEach(f=>vio.observe(f));
+})();
 </script>
 
 </body>
